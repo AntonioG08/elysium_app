@@ -1,0 +1,51 @@
+{
+    "patient_id": "ANTONIO-01",
+    "monitored_at": "2026-07-12T20:44:31.516195",
+    "overall_status": "CRITICAL",
+    "metrics_summary": {
+        "average_heart_rate": 72.0,
+        "minimum_spo2": 92.4
+    },
+    "readings": [
+        {
+            "timestamp": "2026-07-12T20:44:27.515317",
+            "patient_id": "ANTONIO-01",
+            "heart_rate_bpm": 56,
+            "spo2_percent": 97.6,
+            "temperature_c": 38.3,
+            "status": "CRITICAL"
+        },
+        {
+            "timestamp": "2026-07-12T20:44:28.515557",
+            "patient_id": "ANTONIO-01",
+            "heart_rate_bpm": 57,
+            "spo2_percent": 92.4,
+            "temperature_c": 37.1,
+            "status": "CRITICAL"
+        },
+        {
+            "timestamp": "2026-07-12T20:44:29.515767",
+            "patient_id": "ANTONIO-01",
+            "heart_rate_bpm": 57,
+            "spo2_percent": 96.9,
+            "temperature_c": 37.2,
+            "status": "NORMAL"
+        },
+        {
+            "timestamp": "2026-07-12T20:44:30.516028",
+            "patient_id": "ANTONIO-01",
+            "heart_rate_bpm": 97,
+            "spo2_percent": 97.6,
+            "temperature_c": 36.8,
+            "status": "NORMAL"
+        },
+        {
+            "timestamp": "2026-07-12T20:44:31.516154",
+            "patient_id": "ANTONIO-01",
+            "heart_rate_bpm": 93,
+            "spo2_percent": 96.8,
+            "temperature_c": 38.1,
+            "status": "CRITICAL"
+        }
+    ]
+}

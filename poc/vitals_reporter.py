@@ -43,22 +43,23 @@ def save_report(report_data: dict) -> str:
     patient_id = report_data["patient_id"]
     file_path = os.path.join(output_dir, f"report_{patient_id}.json")
     
-    with open(file_path, "W") as f:
+    with open(file_path, "w") as f:
         json.dump(report_data, f, indent=4)
     
     return file_path
 
 # Main function that orchestrates everything
 def main():
+    # Get the needed information from the ENV variables, or use the fallback
     patient_id = os.environ.get("PATIENT_ID", "PATIENT-99")
-    num_readings = int(os.environ.get("NUM_READINGS", "5"))
+    num_readings = int(os.environ.get("NUM_READINGS", "15"))
     interval = int(os.environ.get("READING_INTERVAL", "2")) # seconds
     
     print(f"🏥 Starting vitals monitoring session for Patient: {patient_id}")
     print(f"📋 Collecting {num_readings} readings at {interval}-second intervals...\n")
     
+    # Main cycle that mocks a vital sign device, used during a small period of time
     readings = []
-    
     for i in range(1, num_readings + 1):
         vitals = generate_vitals(patient_id)
         status = analyze_vitals(vitals)
@@ -79,6 +80,7 @@ def main():
         "WARNING" if any(r["status"] == "WARNING" for r in readings) else "NORMAL"
     )
     
+    # Give the final format to the report before saving
     report = {
         "patient_id": patient_id,
         "monitored_at": datetime.now().isoformat(),
