@@ -1,0 +1,11 @@
+# Personal poc script, for practicing Docker commands
+poc/
+
+# Django cache
+*__pycache__
+
+# SQLite test DB
+*.sqlite3
+
+# Environment variables (preferably use AWS Secrets)
+.env
